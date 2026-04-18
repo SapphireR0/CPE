@@ -418,6 +418,10 @@ app.post('/rooms/:code/set-team-name', (req, res) => {
   return res.status(200).json(room);
 });
 
+console.log('RandomLab backend starting...');
+console.log('PORT env:', process.env.PORT);
+console.log('Using port:', port);
+
 app.listen(port, () => {
   console.log(`RandomLab backend listening on port ${port}`);
 });
